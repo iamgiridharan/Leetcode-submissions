@@ -30,6 +30,7 @@ Solve 300+ problems before graduation.
 | [0048-rotate-image](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/0054-spiral-matrix) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/0200-number-of-islands) |
@@ -253,6 +254,7 @@ Solve 300+ problems before graduation.
 | ------- |
 | [0022-generate-parentheses](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/0022-generate-parentheses) |
 | [0070-climbing-stairs](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/0070-climbing-stairs) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0678-valid-parenthesis-string](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/0678-valid-parenthesis-string) |
 | [0877-stone-game](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/0877-stone-game) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
