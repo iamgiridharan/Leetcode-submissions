@@ -48,6 +48,7 @@ Solve 300+ problems before graduation.
 | [0706-design-hashmap](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/0706-design-hashmap) |
 | [0877-stone-game](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/0877-stone-game) |
 | [0912-sort-an-array](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/0912-sort-an-array) |
+| [0977-squares-of-a-sorted-array](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/0977-squares-of-a-sorted-array) |
 | [1260-shift-2d-grid](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/1260-shift-2d-grid) |
 | [1266-minimum-time-visiting-all-points](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/1266-minimum-time-visiting-all-points) |
 | [1267-count-servers-that-communicate](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/1267-count-servers-that-communicate) |
@@ -154,6 +155,7 @@ Solve 300+ problems before graduation.
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0912-sort-an-array](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/0912-sort-an-array) |
+| [0977-squares-of-a-sorted-array](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/0977-squares-of-a-sorted-array) |
 | [1331-rank-transform-of-an-array](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/1331-rank-transform-of-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -176,6 +178,7 @@ Solve 300+ problems before graduation.
 | [0125-valid-palindrome](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/0189-rotate-array) |
+| [0977-squares-of-a-sorted-array](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/0977-squares-of-a-sorted-array) |
 | [1163-last-substring-in-lexicographical-order](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/1163-last-substring-in-lexicographical-order) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1768-merge-strings-alternately](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/1768-merge-strings-alternately) |
