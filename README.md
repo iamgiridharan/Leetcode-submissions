@@ -100,6 +100,7 @@ Solve 300+ problems before graduation.
 | [1592-rearrange-spaces-between-words](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/1592-rearrange-spaces-between-words) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1768-merge-strings-alternately](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/1768-merge-strings-alternately) |
+| [1844-replace-all-digits-with-characters](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/1844-replace-all-digits-with-characters) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/2243-calculate-digit-sum-of-a-string) |
