@@ -111,6 +111,7 @@ Solve 300+ problems before graduation.
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3838-weighted-word-mapping](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/3838-weighted-word-mapping) |
 | [3884-first-matching-character-from-both-ends](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -122,6 +123,7 @@ Solve 300+ problems before graduation.
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/3498-reverse-degree-of-a-string) |
 | [3838-weighted-word-mapping](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/3838-weighted-word-mapping) |
+| [3894-traffic-signal-color](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -225,6 +227,7 @@ Solve 300+ problems before graduation.
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3870-count-commas-in-range](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
