@@ -423,4 +423,8 @@ Solve 300+ problems before graduation.
 |  |
 | ------- |
 | [1266-minimum-time-visiting-all-points](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/1266-minimum-time-visiting-all-points) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
