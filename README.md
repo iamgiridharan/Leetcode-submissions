@@ -278,6 +278,7 @@ Solve 300+ problems before graduation.
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/0278-first-bad-version) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -427,4 +428,8 @@ Solve 300+ problems before graduation.
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/iamgiridharan/Leetcode-submissions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
